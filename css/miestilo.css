@@ -1,0 +1,83 @@
+body{
+    background-color: beige;
+    font-family: sans-serif;
+}
+
+
+#universidad-titulo {
+    color: #ffffff;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    text-align: center;
+    background-image: url('../img/tansparent-of-sea-water-surface-texture-background-free-photo.jpg');
+    font-size: 90px;
+}
+
+#servicios-iconos{
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+}
+
+.icono-servicios{
+    padding: 20px;
+    font-size: 50px;
+    color: blue;
+     border-radius: 55px;
+}
+
+#valores{
+    background-color: #f0f0f0;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.titulo-etica{
+    font-size: 40px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.texto-etica{
+    font-size: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: justify;
+}
+
+.img-etica{
+    width: 140%;
+    height: fit-content;
+}
+
+#compromiso{
+    background-color: #f0f0f0;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.titulo-compromiso{
+    font-size: 40px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.texto-compromiso{
+    font-size: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: justify;
+}
+.img-compromiso{
+    width: 100%;
+    height: auto;
+}
+
+#newsletter{
+    background-image: url('../img/tansparent-of-sea-water-surface-texture-background-free-photo.jpg');
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+#mailchimp{
+    background-color: transparent;
+    color: #ffffff;
+    align-content: center;
+}
